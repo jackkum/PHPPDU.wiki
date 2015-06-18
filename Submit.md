@@ -22,7 +22,9 @@ foreach($parts as $part){
   // and modem answer ' >'
   // then send to modem $str . chr(0x1A);
   // and wait answer like +CMGS: 1\r\n 
-  // here is come index of message stored on modem or sim card
-  // 
+  // here is come index of message, saved on modem or sim card
+  // it can be usefull for wait status report
+  // if from modem came string like /\+CDS\: (\d+)\r\n(\w+)\r\n/
+  // match[0] - index on store, match[1] - pdu string with type Report
 }
 ```
