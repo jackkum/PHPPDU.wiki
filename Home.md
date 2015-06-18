@@ -10,9 +10,9 @@
   * [PID](https://github.com/jackkum/PHPPDU/wiki/PDU%5CPID)
   * [SCA](https://github.com/jackkum/PHPPDU/wiki/PDU%5CSCA)
     * [Type](https://github.com/jackkum/PHPPDU/wiki/PDU%5CSCA%5CType)
-  * SCTS
-  * Type
-    * Deliver
-    * Report
-    * Submit
-  * VP
+  * [SCTS](https://github.com/jackkum/PHPPDU/wiki/PDU%5CSCTS)
+  * [Type](https://github.com/jackkum/PHPPDU/wiki/PDU%5CType)
+    * [Deliver](https://github.com/jackkum/PHPPDU/wiki/PDU%5CType%5CDeliver)
+    * [Report](https://github.com/jackkum/PHPPDU/wiki/PDU%5CType%5CReport)
+    * [Submit](https://github.com/jackkum/PHPPDU/wiki/PDU%5CType%5CSubmit)
+  * [VP](https://github.com/jackkum/PHPPDU/wiki/PDU%5CVP)
