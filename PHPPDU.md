@@ -1,4 +1,0 @@
-* Submit
-* Deliver
-* Report 
-* PDU 
