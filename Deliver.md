@@ -8,7 +8,7 @@ use jackkum\PHPPDU\PDU;
 try {
   $pdu = PDU::parse('...');
 } catch(Exception $ex){
-  // some error, maybe it is not a delivery string or incorrect
+  // some error
 }
 
 // not completed... 
